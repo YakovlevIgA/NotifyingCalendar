@@ -1,0 +1,13 @@
+quiet: false
+disable-version-string: true
+with-expecter: true
+mockname: "{{.InterfaceName}}"
+filename: "{{.MockName}}.go"
+outpkg: mocks
+packages:
+  third/internal/rabbit:
+    interfaces:
+      ClientInterface: { }
+
+
+
